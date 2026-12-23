@@ -7,17 +7,17 @@ powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | ie
 
 uv python install 3.12
 
-mkdir meridian-ai
-cd meridian-ai
+mkdir zenith-ai
+cd zenith-ai
 uv init --python 3.12
 
 
 
-git clone https://github.com/mayank953/meridian-ai-learner.git ../meridian-reference
-cp ../meridian-reference/requirements.txt .
-cp ../meridian-reference/requirements-dev.txt .
-cp ../meridian-reference/.env.example .
-cp -R ../meridian-reference/sample_docs .
+git clone https://github.com/mayank953/meridian-ai-learner.git ../zenith-reference
+cp ../zenith-reference/requirements.txt .
+cp ../zenith-reference/requirements-dev.txt .
+cp ../zenith-reference/.env.example .
+cp -R ../zenith-reference/sample_docs .
 rm main.py
 
 
@@ -46,7 +46,7 @@ touch backend/{api,rag,agent,config,logger,exceptions}/__init__.py
 
 
 
-cp ../meridian-reference/backend/config/settings.py backend/config/settings.py
+cp ../zenith-reference/backend/config/settings.py backend/config/settings.py
 
 
 

@@ -1,0 +1,5 @@
+[flake8]
+# Flake8 checks Python code for style issues. Allow up to 300 characters per line.
+max-line-length = 300
+# Skip installed packages in the virtual environment.
+extend-exclude = .venv
