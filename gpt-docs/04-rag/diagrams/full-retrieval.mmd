@@ -1,0 +1,19 @@
+flowchart TD
+    A["1. Ask about a vendor scoring 80"]
+    B["2. Select the default search method"]
+    C["3. Convert the question into a vector"]
+    D["4. Compare it with stored chunk vectors"]
+    E["5. Get up to three matching passages"]
+    F["6. Label the passages with their sources"]
+    G["7. Combine evidence, instructions<br/>and the original question"]
+    H["8. Ask Gemini to write the answer"]
+    I["9. Return the answer as text"]
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    E --> F
+    F --> G
+    G --> H
+    H --> I
+    A -->|"Keep the question"| G

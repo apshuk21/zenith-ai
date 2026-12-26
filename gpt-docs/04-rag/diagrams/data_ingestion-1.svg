@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="278" viewBox="0 0 390 278" role="img"><title>Read the policy page by page → Split text and label each piece → Save the pieces for search</title>
+<rect width="390" height="278" rx="14" fill="#f5f8fc"/>
+<path d="M195.0 74 V92.0 H195.0 V105" stroke="#476382" stroke-width="2" fill="none"/><polygon points="195.0,110 190.0,102 200.0,102" fill="#476382"/>
+<path d="M195.0 168 V186.0 H195.0 V199" stroke="#476382" stroke-width="2" fill="none"/><polygon points="195.0,204 190.0,196 200.0,196" fill="#476382"/>
+<rect x="15.0" y="16" width="360" height="58" rx="10" fill="#deecff" stroke="#3269ad" stroke-width="1.4"/>
+<text x="195.0" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">Read the policy page by page</text>
+<rect x="15.0" y="110" width="360" height="58" rx="10" fill="#deecff" stroke="#3269ad" stroke-width="1.4"/>
+<text x="195.0" y="144" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">Split text and label each piece</text>
+<rect x="15.0" y="204" width="360" height="58" rx="10" fill="#d2f4e9" stroke="#14806c" stroke-width="1.4"/>
+<text x="195.0" y="238" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">Save the pieces for search</text>
+</svg>

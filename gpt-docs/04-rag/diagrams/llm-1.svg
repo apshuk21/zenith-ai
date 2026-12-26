@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="278" viewBox="0 0 390 278" role="img"><title>Combine instructions, question and policy text → Send the message to Gemini → Read the answer</title>
+<rect width="390" height="278" rx="14" fill="#f5f8fc"/>
+<path d="M195.0 74 V92.0 H195.0 V105" stroke="#476382" stroke-width="2" fill="none"/><polygon points="195.0,110 190.0,102 200.0,102" fill="#476382"/>
+<path d="M195.0 168 V186.0 H195.0 V199" stroke="#476382" stroke-width="2" fill="none"/><polygon points="195.0,204 190.0,196 200.0,196" fill="#476382"/>
+<rect x="15.0" y="16" width="360" height="58" rx="10" fill="#deecff" stroke="#3269ad" stroke-width="1.4"/>
+<text x="195.0" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">Combine instructions, question</text>
+<text x="195.0" y="60" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">and policy text</text>
+<rect x="15.0" y="110" width="360" height="58" rx="10" fill="#deecff" stroke="#3269ad" stroke-width="1.4"/>
+<text x="195.0" y="144" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">Send the message to Gemini</text>
+<rect x="15.0" y="204" width="360" height="58" rx="10" fill="#d2f4e9" stroke="#14806c" stroke-width="1.4"/>
+<text x="195.0" y="238" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">Read the answer</text>
+</svg>

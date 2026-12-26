@@ -1,0 +1,10 @@
+flowchart TD
+    A["Save policy passages"]
+    B["Search for a payment rule"]
+    C["Use the same database connection"]
+    D["Write searchable records"]
+    E["Read matching passages"]
+    A --> C
+    B --> C
+    C -->|"Save"| D
+    C -->|"Search"| E

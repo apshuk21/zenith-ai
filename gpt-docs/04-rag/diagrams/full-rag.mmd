@@ -1,0 +1,24 @@
+flowchart TD
+    A["1. Prepare the policy PDF"]
+    B["2. Ask about a score of 80"]
+    C["Read pages and split text<br/>into chunks"]
+    D["Keep the original question"]
+    E["Give each chunk an ID and<br/>convert its text into a vector"]
+    F["Prepare the search method"]
+    G["Save text, IDs, sources and vectors<br/>in the search database"]
+    H["Convert the question<br/>into a vector"]
+    I["Compare the question vector<br/>with the saved chunk vectors"]
+    J["Get up to three passages and their sources"]
+    K["Give Gemini the original question,<br/>the passages and answering instructions"]
+    L["Return the answer · Net-45 terms"]
+    A --> C
+    B --> D
+    C --> E
+    D --> F
+    E --> G
+    F --> H
+    G --> I
+    H --> I
+    I --> J
+    J --> K
+    K --> L

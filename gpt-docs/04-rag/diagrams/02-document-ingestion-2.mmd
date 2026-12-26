@@ -1,0 +1,10 @@
+flowchart TD
+    A["Read the text on each page"]
+    B["Split long pages into smaller pieces"]
+    C["Give each piece an ID"]
+    D["Connect to the search database"]
+    E["Store text, IDs, sources and vectors"]
+    A --> B
+    B --> C
+    C --> D
+    D --> E

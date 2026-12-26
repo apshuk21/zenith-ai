@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="466" viewBox="0 0 390 466" role="img"><title>Ask about a vendor scoring 80 → Convert the question into numbers Gemini embedding model → Find matching policy passages Chroma database → Combine passages and question LangChain prompt template → Write the answer Gemini chat model</title>
+<rect width="390" height="466" rx="14" fill="#f5f8fc"/>
+<path d="M195.0 74 V92.0 H195.0 V105" stroke="#476382" stroke-width="2" fill="none"/><polygon points="195.0,110 190.0,102 200.0,102" fill="#476382"/>
+<path d="M195.0 168 V186.0 H195.0 V199" stroke="#476382" stroke-width="2" fill="none"/><polygon points="195.0,204 190.0,196 200.0,196" fill="#476382"/>
+<path d="M195.0 262 V280.0 H195.0 V293" stroke="#476382" stroke-width="2" fill="none"/><polygon points="195.0,298 190.0,290 200.0,290" fill="#476382"/>
+<path d="M195.0 356 V374.0 H195.0 V387" stroke="#476382" stroke-width="2" fill="none"/><polygon points="195.0,392 190.0,384 200.0,384" fill="#476382"/>
+<rect x="15.0" y="16" width="360" height="58" rx="10" fill="#deecff" stroke="#3269ad" stroke-width="1.4"/>
+<text x="195.0" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">Ask about a vendor scoring 80</text>
+<rect x="15.0" y="110" width="360" height="58" rx="10" fill="#deecff" stroke="#3269ad" stroke-width="1.4"/>
+<text x="195.0" y="134" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">Convert the question into numbers</text>
+<text x="195.0" y="154" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">Gemini embedding model</text>
+<rect x="15.0" y="204" width="360" height="58" rx="10" fill="#fff0ce" stroke="#af7112" stroke-width="1.4"/>
+<text x="195.0" y="228" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">Find matching policy passages</text>
+<text x="195.0" y="248" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">Chroma database</text>
+<rect x="15.0" y="298" width="360" height="58" rx="10" fill="#deecff" stroke="#3269ad" stroke-width="1.4"/>
+<text x="195.0" y="322" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">Combine passages and question</text>
+<text x="195.0" y="342" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">LangChain prompt template</text>
+<rect x="15.0" y="392" width="360" height="58" rx="10" fill="#d2f4e9" stroke="#14806c" stroke-width="1.4"/>
+<text x="195.0" y="416" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">Write the answer</text>
+<text x="195.0" y="436" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">Gemini chat model</text>
+</svg>

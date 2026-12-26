@@ -6,11 +6,10 @@
 
 A **query** is whatever you give the search system to find evidence. **Intent** is what the user actually wants to know. A rewrite changes the query while aiming to preserve intent. Keep the original question available for the final answer.
 
-```text
-User's words ──┬──────────────────────────────────────► answer model
-              └─► prepare query ─► search ─► evidence ───────▲
-                  you are here
-```
+| What happens to the question? | Why? |
+|---|---|
+| Keep the original words. | The answer model needs to know exactly what the user asked. |
+| Prepare a version for search. | Different words may find the right policy. The passages found go to the answer model alongside the original question. |
 
 Imagine asking a librarian for a book about paying suppliers. The librarian might search for “vendor settlement” as well. That phrase is a way to locate the rule. It tells you nothing yet about how many days you have to pay.
 
@@ -24,14 +23,12 @@ Search each wording, including the original. If the first search finds passages 
 
 Here P is a policy passage, S a supplier list, T a tariff excerpt and E an exception. The labels and rankings are illustrative.
 
-```text
-Original question      → search → P, S
-Rewrite about terms    → search → P, E
-Rewrite about vendors  → search → S, T
-Rewrite about payment  → search → P, S
-                                  ↓
-First occurrence of each        P, S, E, T
-```
+| Wording used for search | Passages found | Passages kept so far |
+|---|---|---|
+| Original question | P, S | P, S |
+| Rewrite about terms | P, E | P, S, E |
+| Rewrite about vendors | S, T | P, S, E, T |
+| Rewrite about payment | P, S | P, S, E, T |
 
 **Deduplication** removes repeated results. It does not automatically judge relevance. E may be essential, while T is a distraction. In Zenith AI exact passage text determines duplicates. Two paraphrases can both survive.
 
@@ -45,13 +42,9 @@ In the [course example](https://meridian-ai-course.netlify.app/module-4#18), the
 
 ### Why would an invented answer help?
 
-```text
-"When do we pay?" → draft policy-style paragraph → embed draft
-                                                        ↓
-Original question + actual policy ◄────────────── search index
-                 ↓
-           supported answer
-```
+1. Start with “When do we pay?” Ask the model to draft a possible policy paragraph.
+2. Convert the draft to numbers and search the index for similar passages.
+3. Set the draft aside. Give the original question and the real policy passages to the answering model.
 
 A draft may introduce vocabulary such as “vendor,” “payment period” and “contract terms” commonly used in policy passages. This makes the comparison more like matching one passage against another. A **hypothetical** passage is just a guess. If it invents a specific supplier or amount, the search may favor unrelated documents. For an exact identifier already present in the question, try direct lookup first.
 
@@ -65,13 +58,10 @@ A draft may introduce vocabulary such as “vendor,” “payment period” and 
 
 Multi-query seeks alternative wording for one fact. Decomposition seeks independently answerable facts. Try counting how many distinct answers the user expects.
 
-```text
-One request
-  ├─ payment terms → policy lookup → Net-45 for qualifying vendors
-  └─ motor duty    → tariff lookup → 2.7% in the fictional excerpt
-                                      ↓
-                         combine with separate sources
-```
+| Part of the question | Document to search | Evidence to keep |
+|---|---|---|
+| When are qualifying suppliers paid? | Procurement policy | Net-45 for low-risk vendors |
+| What duty applies to servo motors? | Tariff excerpt | 2.7% in this fictional example |
 
 Keep “servo motor” in both queries and “low-risk” in the payment query. If the split loses those details, each individual answer can sound correct while answering a broader question. When one part depends on the other, resolve the first fact before forming the second query.
 
@@ -93,4 +83,4 @@ If the previous turn discussed both payment and screening, ask which topic the u
 
 **Conversation history** means previous messages available to the application. Storing messages alone does not give the retriever their meaning. The rewrite step must actually receive the relevant turns. The local question-answering function accepts a single question and a strategy. It does not perform this history-aware step itself.
 
-[Next · During and after search](03-retrieval-and-refinement.md)
+[Previous · Implemented strategies](../02-workflow/04-retrieval-strategies.md) · [Next · During and after search](03-retrieval-and-refinement.md)

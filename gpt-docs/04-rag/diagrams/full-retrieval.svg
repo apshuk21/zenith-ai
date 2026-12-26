@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="842" viewBox="0 0 700 842" role="img"><title>1. Ask about a vendor scoring 80 → 2. Select the default search method → 3. Convert the question into a vector → 4. Compare it with stored chunk vectors → 5. Get up to three matching passages → 6. Label the passages with their sources → 7. Combine evidence, instructions and the original question → 8. Ask Gemini to write the answer → 9. Return the answer as text</title>
+<rect width="700" height="842" rx="14" fill="#f5f8fc"/>
+<path d="M350.0 74 V92.0 H350.0 V105" stroke="#476382" stroke-width="2" fill="none"/><polygon points="350.0,110 345.0,102 355.0,102" fill="#476382"/>
+<path d="M350.0 168 V186.0 H350.0 V199" stroke="#476382" stroke-width="2" fill="none"/><polygon points="350.0,204 345.0,196 355.0,196" fill="#476382"/>
+<path d="M350.0 262 V280.0 H350.0 V293" stroke="#476382" stroke-width="2" fill="none"/><polygon points="350.0,298 345.0,290 355.0,290" fill="#476382"/>
+<path d="M350.0 356 V374.0 H350.0 V387" stroke="#476382" stroke-width="2" fill="none"/><polygon points="350.0,392 345.0,384 355.0,384" fill="#476382"/>
+<path d="M350.0 450 V468.0 H350.0 V481" stroke="#476382" stroke-width="2" fill="none"/><polygon points="350.0,486 345.0,478 355.0,478" fill="#476382"/>
+<path d="M350.0 544 V562.0 H350.0 V575" stroke="#476382" stroke-width="2" fill="none"/><polygon points="350.0,580 345.0,572 355.0,572" fill="#476382"/>
+<path d="M350.0 638 V656.0 H350.0 V669" stroke="#476382" stroke-width="2" fill="none"/><polygon points="350.0,674 345.0,666 355.0,666" fill="#476382"/>
+<path d="M350.0 732 V750.0 H350.0 V763" stroke="#476382" stroke-width="2" fill="none"/><polygon points="350.0,768 345.0,760 355.0,760" fill="#476382"/>
+<path d="M551.0 45 H683 V609 H556.0" stroke="#476382" stroke-width="2" fill="none"/><polygon points="551.0,609 559.0,604 559.0,614" fill="#476382"/>
+<text x="617.0" y="332.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#163556">Keep the question</text>
+<rect x="149.0" y="16" width="402" height="58" rx="10" fill="#deecff" stroke="#3269ad" stroke-width="1.4"/>
+<text x="350.0" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">1. Ask about a vendor scoring 80</text>
+<rect x="149.0" y="110" width="402" height="58" rx="10" fill="#deecff" stroke="#3269ad" stroke-width="1.4"/>
+<text x="350.0" y="144" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">2. Select the default search method</text>
+<rect x="149.0" y="204" width="402" height="58" rx="10" fill="#deecff" stroke="#3269ad" stroke-width="1.4"/>
+<text x="350.0" y="238" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">3. Convert the question into a vector</text>
+<rect x="149.0" y="298" width="402" height="58" rx="10" fill="#deecff" stroke="#3269ad" stroke-width="1.4"/>
+<text x="350.0" y="332" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">4. Compare it with stored chunk vectors</text>
+<rect x="149.0" y="392" width="402" height="58" rx="10" fill="#deecff" stroke="#3269ad" stroke-width="1.4"/>
+<text x="350.0" y="426" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">5. Get up to three matching passages</text>
+<rect x="149.0" y="486" width="402" height="58" rx="10" fill="#deecff" stroke="#3269ad" stroke-width="1.4"/>
+<text x="350.0" y="520" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">6. Label the passages with their sources</text>
+<rect x="149.0" y="580" width="402" height="58" rx="10" fill="#deecff" stroke="#3269ad" stroke-width="1.4"/>
+<text x="350.0" y="604" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">7. Combine evidence, instructions</text>
+<text x="350.0" y="624" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">and the original question</text>
+<rect x="149.0" y="674" width="402" height="58" rx="10" fill="#deecff" stroke="#3269ad" stroke-width="1.4"/>
+<text x="350.0" y="708" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">8. Ask Gemini to write the answer</text>
+<rect x="149.0" y="768" width="402" height="58" rx="10" fill="#d2f4e9" stroke="#14806c" stroke-width="1.4"/>
+<text x="350.0" y="802" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">9. Return the answer as text</text>
+</svg>

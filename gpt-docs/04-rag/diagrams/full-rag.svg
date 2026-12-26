@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="748" viewBox="0 0 700 748" role="img"><title>1. Prepare the policy PDF / 2. Ask about a score of 80 → Read pages and split text into chunks / Keep the original question → Give each chunk an ID and convert its text into a vector / Prepare the search method → Save text, IDs, sources and vectors in the search database / Convert the question into a vector → Compare the question vector with the saved chunk vectors → Get up to three passages and their sources → Give Gemini the original question, the passages and answering instructions → Return the answer · Net-45 terms</title>
+<rect width="700" height="748" rx="14" fill="#f5f8fc"/>
+<path d="M175.0 74 V92.0 H175.0 V105" stroke="#476382" stroke-width="2" fill="none"/><polygon points="175.0,110 170.0,102 180.0,102" fill="#476382"/>
+<path d="M525.0 74 V92.0 H525.0 V105" stroke="#476382" stroke-width="2" fill="none"/><polygon points="525.0,110 520.0,102 530.0,102" fill="#476382"/>
+<path d="M175.0 168 V186.0 H175.0 V199" stroke="#476382" stroke-width="2" fill="none"/><polygon points="175.0,204 170.0,196 180.0,196" fill="#476382"/>
+<path d="M525.0 168 V186.0 H525.0 V199" stroke="#476382" stroke-width="2" fill="none"/><polygon points="525.0,204 520.0,196 530.0,196" fill="#476382"/>
+<path d="M175.0 262 V280.0 H175.0 V293" stroke="#476382" stroke-width="2" fill="none"/><polygon points="175.0,298 170.0,290 180.0,290" fill="#476382"/>
+<path d="M525.0 262 V280.0 H525.0 V293" stroke="#476382" stroke-width="2" fill="none"/><polygon points="525.0,298 520.0,290 530.0,290" fill="#476382"/>
+<path d="M175.0 356 V374.0 H350.0 V387" stroke="#476382" stroke-width="2" fill="none"/><polygon points="350.0,392 345.0,384 355.0,384" fill="#476382"/>
+<path d="M525.0 356 V374.0 H350.0 V387" stroke="#476382" stroke-width="2" fill="none"/><polygon points="350.0,392 345.0,384 355.0,384" fill="#476382"/>
+<path d="M350.0 450 V468.0 H350.0 V481" stroke="#476382" stroke-width="2" fill="none"/><polygon points="350.0,486 345.0,478 355.0,478" fill="#476382"/>
+<path d="M350.0 544 V562.0 H350.0 V575" stroke="#476382" stroke-width="2" fill="none"/><polygon points="350.0,580 345.0,572 355.0,572" fill="#476382"/>
+<path d="M350.0 638 V656.0 H350.0 V669" stroke="#476382" stroke-width="2" fill="none"/><polygon points="350.0,674 345.0,666 355.0,666" fill="#476382"/>
+<rect x="12.0" y="16" width="326.0" height="58" rx="10" fill="#deecff" stroke="#3269ad" stroke-width="1.4"/>
+<text x="175.0" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">1. Prepare the policy PDF</text>
+<rect x="362.0" y="16" width="326.0" height="58" rx="10" fill="#deecff" stroke="#3269ad" stroke-width="1.4"/>
+<text x="525.0" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">2. Ask about a score of 80</text>
+<rect x="12.0" y="110" width="326.0" height="58" rx="10" fill="#deecff" stroke="#3269ad" stroke-width="1.4"/>
+<text x="175.0" y="134" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">Read pages and split text</text>
+<text x="175.0" y="154" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">into chunks</text>
+<rect x="362.0" y="110" width="326.0" height="58" rx="10" fill="#deecff" stroke="#3269ad" stroke-width="1.4"/>
+<text x="525.0" y="144" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">Keep the original question</text>
+<rect x="12.0" y="204" width="326.0" height="58" rx="10" fill="#deecff" stroke="#3269ad" stroke-width="1.4"/>
+<text x="175.0" y="228" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">Give each chunk an ID and</text>
+<text x="175.0" y="248" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">convert its text into a vector</text>
+<rect x="362.0" y="204" width="326.0" height="58" rx="10" fill="#deecff" stroke="#3269ad" stroke-width="1.4"/>
+<text x="525.0" y="238" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">Prepare the search method</text>
+<rect x="12.0" y="298" width="326.0" height="58" rx="10" fill="#fff0ce" stroke="#af7112" stroke-width="1.4"/>
+<text x="175.0" y="322" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">Save text, IDs, sources and vectors</text>
+<text x="175.0" y="342" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">in the search database</text>
+<rect x="362.0" y="298" width="326.0" height="58" rx="10" fill="#deecff" stroke="#3269ad" stroke-width="1.4"/>
+<text x="525.0" y="322" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">Convert the question</text>
+<text x="525.0" y="342" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">into a vector</text>
+<rect x="149.0" y="392" width="402" height="58" rx="10" fill="#deecff" stroke="#3269ad" stroke-width="1.4"/>
+<text x="350.0" y="416" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">Compare the question vector</text>
+<text x="350.0" y="436" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">with the saved chunk vectors</text>
+<rect x="149.0" y="486" width="402" height="58" rx="10" fill="#deecff" stroke="#3269ad" stroke-width="1.4"/>
+<text x="350.0" y="520" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">Get up to three passages and their sources</text>
+<rect x="149.0" y="580" width="402" height="58" rx="10" fill="#deecff" stroke="#3269ad" stroke-width="1.4"/>
+<text x="350.0" y="604" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">Give Gemini the original question,</text>
+<text x="350.0" y="624" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">the passages and answering instructions</text>
+<rect x="149.0" y="674" width="402" height="58" rx="10" fill="#d2f4e9" stroke="#14806c" stroke-width="1.4"/>
+<text x="350.0" y="708" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">Return the answer · Net-45 terms</text>
+</svg>

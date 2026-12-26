@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="264" viewBox="0 0 540 264" role="img"><title>Index one specific PDF or all saved PDFs</title><rect width="540" height="264" rx="14" fill="#f4f7fb"/>
+<rect x="22" y="17" width="232" height="42" rx="9" fill="#deecff" stroke="#3269ad" stroke-width="1.5"/>
+<text x="138" y="43" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#142e48">Index one specific PDF</text>
+<rect x="286" y="17" width="232" height="42" rx="9" fill="#deecff" stroke="#3269ad" stroke-width="1.5"/>
+<text x="402" y="43" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#142e48">Index all saved PDFs</text>
+<rect x="286" y="111" width="232" height="42" rx="9" fill="#deecff" stroke="#3269ad" stroke-width="1.5"/>
+<text x="402" y="137" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#142e48">ingest_stored_pdfs()</text>
+<rect x="154" y="205" width="232" height="42" rx="9" fill="#d2f4e9" stroke="#14806c" stroke-width="1.5"/>
+<text x="270" y="231" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#142e48">ingest_pdf()</text>
+<path d="M138 59 V176 H216 V200" fill="none" stroke="#486581" stroke-width="2"/><polygon points="216,205 211,197 221,197" fill="#486581"/>
+<path d="M402 59 V106" fill="none" stroke="#486581" stroke-width="2"/><polygon points="402,111 397,103 407,103" fill="#486581"/>
+<path d="M402 153 V176 H324 V200" fill="none" stroke="#486581" stroke-width="2"/><polygon points="324,205 319,197 329,197" fill="#486581"/>
+<text x="100" y="130" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#142e48">directly</text>
+<text x="457" y="179" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#142e48">once per file</text>
+</svg>

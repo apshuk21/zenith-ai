@@ -16,14 +16,10 @@ A fixed corrective loop asks whether the current evidence is sufficient. An agen
 
 In a fixed pipeline, the developer specifies the sequence of steps. A **tool** is an operation the application lets a model request, such as searching documents or looking up an invoice. An **agent** selects the next available action based on what it has learned. The application executes permitted actions and returns their results.
 
-```text
-Question → choose an action → policy search → rule found
-                 ▲                                │
-                 └──────── inspect result ◄───────┘
-                 │
-                 ├─► invoice lookup → missing date → explain gap
-                 └─► enough evidence → answer with sources
-```
+1. Look up the payment rule in the policy.
+2. Check whether the question also requires information about a particular invoice.
+3. If it does, look up the invoice. If the date is missing, explain what cannot be determined.
+4. Once the evidence is sufficient, answer and identify the sources.
 
 Suppose the policy says Net-45 but no invoice date is available. The agent should stop or request the missing record. Repeatedly reading the policy cannot establish whether a specific invoice is overdue. A **stopping rule** defines when to finish, such as finding sufficient evidence, running out of permitted actions or reaching a maximum number of attempts.
 
@@ -33,11 +29,10 @@ Suppose the policy says Net-45 but no invoice date is available. The agent shoul
 
 A **graph** represents things and the links between them. An **entity** is a particular thing, such as a supplier. A **node** represents it. An **edge** represents a relationship, ideally with a reference to the document supporting it. Following one link is often called a **hop**.
 
-```text
-Supplier A ──supplies──► Motor X ──used by──► Factory East
-                             └─────used by──► Factory West
-Supplier B ──supplies──► Motor Y ──used by──► Factory East
-```
+| Supplier | Component supplied | Factories using that component |
+|---|---|---|
+| Supplier A | Motor X | Factory East and Factory West |
+| Supplier B | Motor Y | Factory East |
 
 In this invented example, start at each factory, identify shared motors, then look up who supplies them. Motor X appears at both factories, so Supplier A qualifies. Supplier B has only one documented connection. Verify the links before answering. Two documents might use the same short name for different motors, creating a false connection.
 
@@ -47,19 +42,15 @@ A graph helps when the answer depends on combining links. For “What is the dut
 
 A **modality** is a form of information such as text or an image. A scanned page may be a picture of words. **Optical character recognition (OCR)** converts visible characters into machine-readable text. **Parsing** organizes extracted content into meaningful pieces such as rows and headings.
 
-```text
-Image of a table                 Flattened text
-Risk       Terms                 Low Moderate Net-45 Deposit
-Low        Net-45                  ↑ Which term belongs to which risk?
-Moderate   Deposit
+| Risk group | Payment terms, simplified |
+|---|---|
+| Low | Net-45 |
+| Moderate | Deposit |
 
-Structure-preserving extraction
-  Row 1 → Risk = Low       | Terms = Net-45
-  Row 2 → Risk = Moderate  | Terms = Deposit
-```
+A poor extraction might produce “Low Moderate Net-45 Deposit.” All four values survive, but the reader must guess which terms go together. Keeping each table row intact preserves the connection.
 
 This table is simplified for illustration. For a question about moderate risk, the link between the row label and the value is part of the evidence. OCR may recognize every word and still lose that link. Preserve the row with its headers or retrieve the image for a model that can interpret it. When a chart uses colors, include its legend and axes as well.
 
 **Check yourself.** If a chart was never indexed, can an agent find its missing values by repeatedly querying the same text store? No. Fix how evidence enters the system. These architectures describe possible designs beyond the three strategy choices in the current project.
 
-[Next · Trace the project](05-trace-the-project.md)
+[Previous · During and after search](03-retrieval-and-refinement.md) · [Next · Choosing a technique](05-choosing-a-technique.md)

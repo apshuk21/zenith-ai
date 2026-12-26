@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="278" viewBox="0 0 560 278" role="img"><title>Is a client already saved in memory? → Reuse the saved client / Create a client → Return the existing client / Save and return it if setup succeeds</title>
+<rect width="560" height="278" rx="14" fill="#f5f8fc"/>
+<path d="M280.0 74 V92.0 H140.0 V105" stroke="#476382" stroke-width="2" fill="none"/><polygon points="140.0,110 135.0,102 145.0,102" fill="#476382"/>
+<path d="M280.0 74 V92.0 H420.0 V105" stroke="#476382" stroke-width="2" fill="none"/><polygon points="420.0,110 415.0,102 425.0,102" fill="#476382"/>
+<path d="M140.0 168 V186.0 H140.0 V199" stroke="#476382" stroke-width="2" fill="none"/><polygon points="140.0,204 135.0,196 145.0,196" fill="#476382"/>
+<path d="M420.0 168 V186.0 H420.0 V199" stroke="#476382" stroke-width="2" fill="none"/><polygon points="420.0,204 415.0,196 425.0,196" fill="#476382"/>
+<rect x="168.0" y="82.0" width="84" height="20" fill="#f5f8fc"/>
+<text x="210.0" y="96.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#163556">Yes</text>
+<rect x="308.0" y="82.0" width="84" height="20" fill="#f5f8fc"/>
+<text x="350.0" y="96.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#163556">No</text>
+<rect x="100.0" y="16" width="360" height="58" rx="10" fill="#deecff" stroke="#3269ad" stroke-width="1.4"/>
+<text x="280.0" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">Is a client already saved in memory?</text>
+<rect x="12.0" y="110" width="256.0" height="58" rx="10" fill="#deecff" stroke="#3269ad" stroke-width="1.4"/>
+<text x="140.0" y="144" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">Reuse the saved client</text>
+<rect x="292.0" y="110" width="256.0" height="58" rx="10" fill="#deecff" stroke="#3269ad" stroke-width="1.4"/>
+<text x="420.0" y="144" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">Create a client</text>
+<rect x="12.0" y="204" width="256.0" height="58" rx="10" fill="#d2f4e9" stroke="#14806c" stroke-width="1.4"/>
+<text x="140.0" y="238" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">Return the existing client</text>
+<rect x="292.0" y="204" width="256.0" height="58" rx="10" fill="#d2f4e9" stroke="#14806c" stroke-width="1.4"/>
+<text x="420.0" y="228" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">Save and return it</text>
+<text x="420.0" y="248" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">if setup succeeds</text>
+</svg>

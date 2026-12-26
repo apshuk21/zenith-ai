@@ -1,0 +1,12 @@
+flowchart TD
+    A["Which search method did the caller select?"]
+    B["Search the question<br/>once"]
+    C["Search several<br/>versions of the question"]
+    D["Search once, then<br/>keep relevant sentences"]
+    E["Pass the selected text to the answer step"]
+    A -->|"similarity"| B
+    A -->|"multiquery"| C
+    A -->|"contextual"| D
+    B --> E
+    C --> E
+    D --> E

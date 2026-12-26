@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="610" height="264" viewBox="0 0 610 264" role="img"><title>policy.pdf → First page / Second page → Chunk 0 · Payments / Chunk 1 · Screening / Chunk 2 · Approvals</title>
+<rect width="610" height="264" rx="14" fill="#f4f7fb"/>
+<path d="M305.0 59 V85.0 H206.0 V106" fill="none" stroke="#486581" stroke-width="1.8"/><polygon points="206.0,111 201.0,103 211.0,103" fill="#486581"/>
+<path d="M305.0 59 V85.0 H404.0 V106" fill="none" stroke="#486581" stroke-width="1.8"/><polygon points="404.0,111 399.0,103 409.0,103" fill="#486581"/>
+<path d="M206.0 153 V179.0 H107.0 V200" fill="none" stroke="#486581" stroke-width="1.8"/><polygon points="107.0,205 102.0,197 112.0,197" fill="#486581"/>
+<path d="M206.0 153 V179.0 H305.0 V200" fill="none" stroke="#486581" stroke-width="1.8"/><polygon points="305.0,205 300.0,197 310.0,197" fill="#486581"/>
+<path d="M404.0 153 V179.0 H503.0 V200" fill="none" stroke="#486581" stroke-width="1.8"/><polygon points="503.0,205 498.0,197 508.0,197" fill="#486581"/>
+<rect x="216.0" y="17" width="178" height="42" rx="9" fill="#deecff" stroke="#3269ad" stroke-width="1.5"/>
+<text x="305.0" y="43" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#142e48">policy.pdf</text>
+<rect x="117.0" y="111" width="178" height="42" rx="9" fill="#deecff" stroke="#3269ad" stroke-width="1.5"/>
+<text x="206.0" y="137" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#142e48">First page</text>
+<rect x="315.0" y="111" width="178" height="42" rx="9" fill="#deecff" stroke="#3269ad" stroke-width="1.5"/>
+<text x="404.0" y="137" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#142e48">Second page</text>
+<rect x="18.0" y="205" width="178" height="42" rx="9" fill="#d2f4e9" stroke="#14806c" stroke-width="1.5"/>
+<text x="107.0" y="231" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#142e48">Chunk 0 · Payments</text>
+<rect x="216.0" y="205" width="178" height="42" rx="9" fill="#d2f4e9" stroke="#14806c" stroke-width="1.5"/>
+<text x="305.0" y="231" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#142e48">Chunk 1 · Screening</text>
+<rect x="414.0" y="205" width="178" height="42" rx="9" fill="#d2f4e9" stroke="#14806c" stroke-width="1.5"/>
+<text x="503.0" y="231" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#142e48">Chunk 2 · Approvals</text>
+</svg>

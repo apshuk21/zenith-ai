@@ -1,0 +1,8 @@
+flowchart TD
+    A["Read the PDF text<br/>PyPDFLoader"]
+    B["Split long pages into chunks<br/>RecursiveCharacterTextSplitter"]
+    C["Create one vector per chunk<br/>Gemini embedding model"]
+    D["Save text, vectors, IDs and sources<br/>Chroma database"]
+    A --> B
+    B --> C
+    C --> D

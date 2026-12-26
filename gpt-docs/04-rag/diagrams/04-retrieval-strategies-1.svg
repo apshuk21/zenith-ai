@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="278" viewBox="0 0 700 278" role="img"><title>Which search method did the caller select? → Search the question once / Search several versions of the question / Search once, then keep relevant sentences → Pass the selected text to the answer step</title>
+<rect width="700" height="278" rx="14" fill="#f5f8fc"/>
+<path d="M350.0 74 V92.0 H116.66666666666667 V105" stroke="#476382" stroke-width="2" fill="none"/><polygon points="116.66666666666667,110 111.66666666666667,102 121.66666666666667,102" fill="#476382"/>
+<path d="M350.0 74 V92.0 H350.0 V105" stroke="#476382" stroke-width="2" fill="none"/><polygon points="350.0,110 345.0,102 355.0,102" fill="#476382"/>
+<path d="M350.0 74 V92.0 H583.3333333333334 V105" stroke="#476382" stroke-width="2" fill="none"/><polygon points="583.3333333333334,110 578.3333333333334,102 588.3333333333334,102" fill="#476382"/>
+<path d="M116.66666666666667 168 V186.0 H350.0 V199" stroke="#476382" stroke-width="2" fill="none"/><polygon points="350.0,204 345.0,196 355.0,196" fill="#476382"/>
+<path d="M350.0 168 V186.0 H350.0 V199" stroke="#476382" stroke-width="2" fill="none"/><polygon points="350.0,204 345.0,196 355.0,196" fill="#476382"/>
+<path d="M583.3333333333334 168 V186.0 H350.0 V199" stroke="#476382" stroke-width="2" fill="none"/><polygon points="350.0,204 345.0,196 355.0,196" fill="#476382"/>
+<rect x="191.33333333333334" y="82.0" width="84" height="20" fill="#f5f8fc"/>
+<text x="233.33333333333334" y="96.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#163556">similarity</text>
+<rect x="308.0" y="82.0" width="84" height="20" fill="#f5f8fc"/>
+<text x="350.0" y="96.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#163556">multiquery</text>
+<rect x="424.6666666666667" y="82.0" width="84" height="20" fill="#f5f8fc"/>
+<text x="466.6666666666667" y="96.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#163556">contextual</text>
+<rect x="170.0" y="16" width="360" height="58" rx="10" fill="#deecff" stroke="#3269ad" stroke-width="1.4"/>
+<text x="350.0" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">Which search method did the caller select?</text>
+<rect x="12.0" y="110" width="209.33333333333334" height="58" rx="10" fill="#deecff" stroke="#3269ad" stroke-width="1.4"/>
+<text x="116.66666666666667" y="134" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#163556">Search the question</text>
+<text x="116.66666666666667" y="154" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#163556">once</text>
+<rect x="245.33333333333331" y="110" width="209.33333333333334" height="58" rx="10" fill="#deecff" stroke="#3269ad" stroke-width="1.4"/>
+<text x="350.0" y="134" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#163556">Search several</text>
+<text x="350.0" y="154" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#163556">versions of the question</text>
+<rect x="478.6666666666667" y="110" width="209.33333333333334" height="58" rx="10" fill="#deecff" stroke="#3269ad" stroke-width="1.4"/>
+<text x="583.3333333333334" y="134" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#163556">Search once, then</text>
+<text x="583.3333333333334" y="154" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#163556">keep relevant sentences</text>
+<rect x="170.0" y="204" width="360" height="58" rx="10" fill="#d2f4e9" stroke="#14806c" stroke-width="1.4"/>
+<text x="350.0" y="238" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">Pass the selected text to the answer step</text>
+</svg>

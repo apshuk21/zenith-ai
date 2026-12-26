@@ -1,0 +1,4 @@
+flowchart TD
+    A["Index one specific PDF"] -->|"directly"| D["ingest_pdf()"]
+    B["Index all saved PDFs"] --> C["ingest_stored_pdfs()"]
+    C -->|"once per file"| D

@@ -1,20 +1,18 @@
-# 06 · Choosing a technique
+# 05 · Choosing a technique
 
-[Back to the index](README.md) · [Course diagnostic, slide 22](https://meridian-ai-course.netlify.app/module-4#22)
+[Back to the index](../../README.md) · [Course diagnostic, slide 22](https://meridian-ai-course.netlify.app/module-4#22)
 
 ## Locate the first place where the answer became impossible
 
-```text
-Can you find the answer in the original source?
-  no  → explain the missing evidence
-  yes → did the relevant passage reach the index?
-          no  → inspect loading and splitting
-          yes → was it retrieved?
-                  no  → inspect query and search
-                  yes → did the final prompt keep it?
-                          no  → inspect ranking, filtering and trimming
-                          yes → compare the generated claims with the passage
-```
+Start at the top. If the answer is yes, continue to the next row. Stop at the first no.
+
+| Question | If no, inspect this first |
+|---|---|
+| Does the original PDF contain the answer? | Identify the missing evidence. |
+| Did the relevant text reach the searchable index? | Check PDF reading and splitting. |
+| Did the search return that passage? | Check the wording and search method. |
+| Did the passage reach the final prompt with all conditions intact? | Check selection and sentence extraction. |
+| Does the answer accurately reflect that passage? | Compare the model’s claims with the evidence it received. |
 
 **Filtering** means removing candidates that fail a condition. For example, the contextual strategy drops passages the extractor marked irrelevant. When a condition disappears, compare the input and output at that boundary before making changes.
 
@@ -40,7 +38,7 @@ Start with basic similarity search. Inspect the retrieved text and the final pro
 
 Suppose the question is “What terms apply to a supplier with a score of 65?” and the answer says Net-45.
 
-The [fictional policy, page 1](../sample_docs/aldermoor_procurement_policy.pdf) places 65 in the 50–74 band. It requires a 25–50% deposit or a confirmed letter of credit. Net-45 applies at 75 or above.
+The [fictional policy, page 1](../../../sample_docs/aldermoor_procurement_policy.pdf) places 65 in the 50–74 band. It requires a 25–50% deposit or a confirmed letter of credit. Net-45 applies at 75 or above.
 
 Trace where the correct condition disappeared.
 
@@ -49,7 +47,7 @@ Trace where the correct condition disappeared.
 - **Retrieved but missing from the prompt?** Inspect selection and compression.
 - **Present in the prompt but applied incorrectly?** Inspect answer generation. More searches may just repeat the same evidence.
 
-For a two-part question, check each fact independently. Low-risk servo motor supplier terms come from the procurement policy. The illustrative 2.7% duty for heading 8501 comes from the [fictional tariff excerpt, page 1](../sample_docs/eu_tariff_schedule_excerpt.pdf). Finding one document does not establish both facts.
+For a two-part question, check each fact independently. Low-risk servo motor supplier terms come from the procurement policy. The illustrative 2.7% duty for heading 8501 comes from the [fictional tariff excerpt, page 1](../../../sample_docs/eu_tariff_schedule_excerpt.pdf). Finding one document does not establish both facts.
 
 The key distinction is whether the system found the evidence, retained it and used it correctly.
 
@@ -98,6 +96,20 @@ First point of failure        ____________________________
 One change to compare         ____________________________
 ```
 
+## Would the experiment actually distinguish the strategies?
+
+Imagine testing only the [procurement policy](../../../sample_docs/aldermoor_procurement_policy.pdf) with the default splitter. It produces **one chunk**. If the database contains only that record, every successful search that returns it puts it first. A perfect first-place result tells you little about the ability to distinguish payment terms from tariffs.
+
+**What the sample files actually produce.** I ran the local PDF loader and the project’s default splitter on all four sample PDFs. Each produced one chunk, for four in total. With those four records alone, a top-three search can leave out just one. For a payment question, check whether the procurement policy ranks first as well as whether it appears anywhere in the three. The contextual strategy can request ten matches but would have at most four to process here.
+
+1. **Start with a baseline.** Use similarity search and record which passage supports the answer. A baseline is the result you compare changes against.
+2. **Give search a real choice.** Include the tariff, annual report and accounting samples. For a top-three test, confirm that more than three records are eligible. Keep that same collection for every strategy.
+3. **Test boundaries and missing facts.** Try 74, 75, and a request for an actual invoice date. Record the expected source, the condition that must survive and any facts the model should say are unknown.
+4. **Change only the retrieval method.** Record the order of returned passages, the sentences sent to the model, the reply and total waiting time. For multi-query, also check the rewrites. Repeat each question to see whether the result varies.
+5. **Decide using the original failure.** If multi-query finds a previously missed rule but changes “74” to “75,” the extra match is misleading. If both methods answer equally well, prefer the simpler method unless another measured need justifies the extra work.
+
+The chunk counts above were measured locally. The strategy comparison is an exercise. No live model performance was measured. The [course timings](../02-workflow/04-retrieval-strategies.md) give examples of waiting time only.
+
 ## Self-check
 
 1. The correct passage is fourth. Only three passages reach the reranker. Can it move the fourth one to first place?
@@ -115,4 +127,4 @@ One change to compare         ____________________________
 
 </details>
 
-[Return to the lesson index](README.md)
+[Previous · During and after search](03-retrieval-and-refinement.md) · [Next · The tools behind RAG](06-the-tools-behind-rag.md) · [Module index](../README.md)

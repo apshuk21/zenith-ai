@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="560" viewBox="0 0 700 560" role="img"><title>Run the prepared steps → Find up to three matching passages → Add the source name to each passage → Combine question and evidence → Ask Gemini to write an answer → Return the reply as plain text</title>
+<rect width="700" height="560" rx="14" fill="#f5f8fc"/>
+<path d="M350.0 74 V92.0 H350.0 V105" stroke="#476382" stroke-width="2" fill="none"/><polygon points="350.0,110 345.0,102 355.0,102" fill="#476382"/>
+<path d="M350.0 168 V186.0 H350.0 V199" stroke="#476382" stroke-width="2" fill="none"/><polygon points="350.0,204 345.0,196 355.0,196" fill="#476382"/>
+<path d="M350.0 262 V280.0 H350.0 V293" stroke="#476382" stroke-width="2" fill="none"/><polygon points="350.0,298 345.0,290 355.0,290" fill="#476382"/>
+<path d="M551.0 45 H683 V327 H556.0" stroke="#476382" stroke-width="2" fill="none"/><polygon points="551.0,327 559.0,322 559.0,332" fill="#476382"/>
+<path d="M350.0 356 V374.0 H350.0 V387" stroke="#476382" stroke-width="2" fill="none"/><polygon points="350.0,392 345.0,384 355.0,384" fill="#476382"/>
+<path d="M350.0 450 V468.0 H350.0 V481" stroke="#476382" stroke-width="2" fill="none"/><polygon points="350.0,486 345.0,478 355.0,478" fill="#476382"/>
+<text x="617.0" y="191.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#163556">Original question</text>
+<rect x="149.0" y="16" width="402" height="58" rx="10" fill="#deecff" stroke="#3269ad" stroke-width="1.4"/>
+<text x="350.0" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">Run the prepared steps</text>
+<rect x="149.0" y="110" width="402" height="58" rx="10" fill="#deecff" stroke="#3269ad" stroke-width="1.4"/>
+<text x="350.0" y="144" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">Find up to three matching passages</text>
+<rect x="149.0" y="204" width="402" height="58" rx="10" fill="#deecff" stroke="#3269ad" stroke-width="1.4"/>
+<text x="350.0" y="238" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">Add the source name to each passage</text>
+<rect x="149.0" y="298" width="402" height="58" rx="10" fill="#deecff" stroke="#3269ad" stroke-width="1.4"/>
+<text x="350.0" y="332" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">Combine question and evidence</text>
+<rect x="149.0" y="392" width="402" height="58" rx="10" fill="#deecff" stroke="#3269ad" stroke-width="1.4"/>
+<text x="350.0" y="426" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">Ask Gemini to write an answer</text>
+<rect x="149.0" y="486" width="402" height="58" rx="10" fill="#d2f4e9" stroke="#14806c" stroke-width="1.4"/>
+<text x="350.0" y="520" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">Return the reply as plain text</text>
+</svg>

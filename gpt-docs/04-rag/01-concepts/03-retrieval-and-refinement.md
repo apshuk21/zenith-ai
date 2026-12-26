@@ -4,11 +4,10 @@
 
 A **candidate** is a possible match that still needs checking. Think of finding eight books in a catalogue, choosing three to open and highlighting two paragraphs. The catalogue search, choice of books and choice of sentences solve different problems.
 
-```text
-Indexed passages → first search → candidates → rerank → selected passages
-                                                           ↓
-Answer model ◄── question + evidence ◄── trim irrelevant sentences
-```
+1. Search the indexed text for possible matches.
+2. Review those passages and put the most useful ones first. This is **reranking**.
+3. Select the strongest passages and trim unrelated sentences if needed.
+4. Give the original question and selected evidence to the model.
 
 This is one possible combination. A basic retriever can hand its results straight to the answer model. Libraries sometimes package several operations inside one retriever, so identify each stage by what it does.
 
@@ -38,13 +37,10 @@ A **lexical** search works with words or terms, including numbers if the search 
 
 You may hear the words **sparse** and **dense**. Imagine a column for every word in the collection. One passage uses very few columns, leaving most empty, hence sparse. A typical meaning embedding uses many values together, hence dense. You cannot usually point to one embedding value and call it the “motor” value.
 
-```text
-Question about servo motors, heading 8501
-  ├─ lexical ranking   1 tariff     2 product catalogue
-  └─ semantic ranking  1 catalogue  2 tariff   3 policy
-                               ↓
-                      combine rankings
-```
+| Search for servo motors under heading 8501 | First match | Second match | Third match |
+|---|---|---|---|
+| Match the exact terms | Tariff | Product catalogue | — |
+| Match the meaning | Product catalogue | Tariff | Policy |
 
 **Rank fusion** combines ordered lists. Reciprocal Rank Fusion rewards high positions across searches without assuming both systems' raw scores mean the same thing. In this example the first two passages swap places, so equal weighting can leave them tied. Both are candidates. A second check can distinguish a catalogue description from a duty rate.
 
@@ -60,14 +56,15 @@ A setting often called **lambda** controls how much the selector favors direct r
 
 ### Parent retrieval · Follow the link back
 
-```text
-Parent P7    Vendor policy section
-             ├─ child C1   Defines low risk
-             ├─ child C2   "These vendors receive Net-45"
-             └─ child C3   States an exception
+Suppose the vendor policy section has the label P7. It contains three smaller pieces.
 
-Query → matches C2 → read C2's parent ID, P7 → load section P7
-```
+| Piece | Text or purpose |
+|---|---|
+| C1 | Defines which vendors have low risk. |
+| C2 | “These vendors receive Net-45.” |
+| C3 | States an exception. |
+
+If search finds C2, its stored link to P7 lets the program read all three pieces together. Now “these vendors” has a clear meaning.
 
 A **child** is a small searchable piece. Its **parent** is the larger text it came from. A parent ID is the stored label that connects them. Fetch P7 once if several children match. A filename alone identifies the entire PDF and may be too broad to locate a particular section.
 
@@ -83,11 +80,10 @@ A **child** is a small searchable piece. Its **parent** is the larger text it ca
 
 A **bi-encoder** represents question and passage separately. Document vectors can be prepared in advance and reused. A **cross-encoder** reads a question and one candidate together to judge how well that specific pair fits. Repeating that work for every passage in a library would be expensive. Using it on a shortlist is more manageable.
 
-```text
-First search    tariff → introduction → duplicate → payment rule
-Pairwise review "Does this passage specify payment terms?"
-New order       payment rule → introduction → duplicate → tariff
-```
+| Search stage | First | Second | Third | Fourth |
+|---|---|---|---|---|
+| Initial matches | Tariff | Introduction | Duplicate | Payment rule |
+| After checking which passage answers the payment question | Payment rule | Introduction | Duplicate | Tariff |
 
 This is an illustrative outcome. A reranker can make mistakes. If you change only the order, the words inside each passage remain unchanged.
 
@@ -105,19 +101,14 @@ Extraction aims to copy. Summarization rewrites. Even a model asked to copy can 
 
 ### When should the system try again?
 
-```text
-Question → search → check evidence ── sufficient → answer
-                        │
-                    insufficient
-                        ↓
-           retry available? ── no → explain what is missing
-                        │ yes
-                        ↓
-             revise query → search again
-```
+| What did the search find? | Next step |
+|---|---|
+| Enough evidence for the question | Answer using the passages. |
+| Evidence is missing and another attempt is allowed | Revise the wording, search again and check the new result. |
+| Evidence is still missing after the allowed attempts | Explain which facts the documents do not establish. |
 
 A **grader** is a rule or model that judges whether the evidence covers the request. For “What day was invoice 123 paid?” a policy gives expected terms, not the actual payment date. A second search could look for an invoice record if available. If the collection contains only policies, the correct response is that the date cannot be established.
 
 **Choose by symptom.** Missing surroundings suggest parent retrieval. Excess surroundings suggest compression. Repeated candidates suggest MMR. A good candidate buried in the list suggests reranking.
 
-[Next · Beyond one search](04-beyond-one-search.md)
+[Previous · Before search](02-before-search.md) · [Next · Choosing a technique](05-choosing-a-technique.md) · [Optional · Beyond one search](04-beyond-one-search.md)

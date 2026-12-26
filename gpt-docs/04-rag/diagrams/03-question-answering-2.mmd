@@ -1,0 +1,13 @@
+flowchart TD
+    A["Run the prepared steps"]
+    B["Find up to three matching passages"]
+    C["Add the source name to each passage"]
+    D["Combine question and evidence"]
+    E["Ask Gemini to write an answer"]
+    F["Return the reply as plain text"]
+    A --> B
+    B --> C
+    C --> D
+    A -->|"Original question"| D
+    D --> E
+    E --> F

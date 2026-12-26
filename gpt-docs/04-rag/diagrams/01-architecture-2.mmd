@@ -1,0 +1,12 @@
+flowchart TD
+    A["Your question"]
+    B["Saved policy text"]
+    C["Find passages related to the question"]
+    D["Combine the question and passages"]
+    E["Ask Gemini to read them"]
+    F["Return the answer"]
+    A --> C
+    B --> C
+    C --> D
+    D --> E
+    E --> F

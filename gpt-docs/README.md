@@ -1,18 +1,12 @@
 # Zenith AI learning notes
 
-## Module 4 · The types of RAG
+## Module 4 · Retrieval-augmented generation
 
-Read in order. Each lesson builds on the same fictional supplier example. The first four cover [course slides 12–24](https://meridian-ai-course.netlify.app/module-4#12). The last two connect the lesson to this checkout and explain how to choose a technique.
+Begin with the [RAG workflow](04-rag/WORKFLOW.md) to see how indexing and answering fit together. The [module index](04-rag/README.md) pairs each Python source file with its pseudocode and gives the reading order.
 
-| Lesson | What you should be able to do |
-|---|---|
-| [01 · From PDF to answer](01-from-pdf-to-answer.md) | Draw the pipeline and locate the search boundary. |
-| [02 · Before search](02-before-search.md) | Choose a rewrite that preserves the user's intent. |
-| [03 · During and after search](03-retrieval-and-refinement.md) | Decide whether to change the search, ranking or text. |
-| [04 · Beyond one search](04-beyond-one-search.md) | Recognize when a larger design is justified. |
-| [05 · Trace the project](05-trace-the-project.md) | Follow the three retrievers through the Python code. |
-| [06 · Choosing a technique](06-choosing-a-technique.md) | Trace a wrong answer to its cause. |
+- [Concepts from the beginning](04-rag/01-concepts/01-from-pdf-to-answer.md)
+- [Search strategies and the tools that implement them](04-rag/01-concepts/06-the-tools-behind-rag.md)
+- [Follow a request through retrieval.py](04-rag/03-code-walkthroughs/retrieval.py.md)
+- [Optional side note on client reuse](04-rag/side-notes/side-note-lru-cache.md)
 
-The course calls its app Meridian. References to local behavior describe the code reviewed in Zenith AI, which is under development. The examples use fictional teaching data. No live model results are assumed.
-
-For a broader introduction, see the [existing project overview](../docs/11-rag-explained.md).
+The course calls its application Meridian. These notes describe the current Zenith AI checkout. Dry runs use fictional teaching data. See also the [existing project overview](../docs/11-rag-explained.md).

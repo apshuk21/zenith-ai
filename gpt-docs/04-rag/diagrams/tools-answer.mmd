@@ -1,0 +1,10 @@
+flowchart TD
+    A["Ask about a vendor scoring 80"]
+    B["Convert the question into numbers<br/>Gemini embedding model"]
+    C["Find matching policy passages<br/>Chroma database"]
+    D["Combine passages and question<br/>LangChain prompt template"]
+    E["Write the answer<br/>Gemini chat model"]
+    A --> B
+    B --> C
+    C --> D
+    D --> E

@@ -1,0 +1,16 @@
+flowchart TD
+    A["1. Choose a PDF or list saved PDFs"]
+    B["2. Open each file and read its pages"]
+    C["3. Attach the source name and page number"]
+    D["4. Split each page into chunks"]
+    E["5. Give each chunk its own ID"]
+    F["6. Convert each chunk’s text into a vector"]
+    G["7. Store the text, vector, ID and source<br/>in the search database"]
+    H["8. Return page and chunk counts"]
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    E --> F
+    F --> G
+    G --> H

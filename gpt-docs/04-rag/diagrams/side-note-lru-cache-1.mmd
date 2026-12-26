@@ -1,0 +1,10 @@
+flowchart TD
+    A["Is a client already saved in memory?"]
+    B["Reuse the saved client"]
+    C["Create a client"]
+    D["Return the existing client"]
+    E["Save and return it<br/>if setup succeeds"]
+    A -->|"Yes"| B
+    A -->|"No"| C
+    B --> D
+    C --> E

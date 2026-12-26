@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="278" viewBox="0 0 560 278" role="img"><title>Receive the question → Prepare the steps for answering → Choose how to search / Prepare the Gemini client</title>
+<rect width="560" height="278" rx="14" fill="#f5f8fc"/>
+<path d="M280.0 74 V92.0 H280.0 V105" stroke="#476382" stroke-width="2" fill="none"/><polygon points="280.0,110 275.0,102 285.0,102" fill="#476382"/>
+<path d="M280.0 168 V186.0 H140.0 V199" stroke="#476382" stroke-width="2" fill="none"/><polygon points="140.0,204 135.0,196 145.0,196" fill="#476382"/>
+<path d="M280.0 168 V186.0 H420.0 V199" stroke="#476382" stroke-width="2" fill="none"/><polygon points="420.0,204 415.0,196 425.0,196" fill="#476382"/>
+<rect x="100.0" y="16" width="360" height="58" rx="10" fill="#deecff" stroke="#3269ad" stroke-width="1.4"/>
+<text x="280.0" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">Receive the question</text>
+<rect x="100.0" y="110" width="360" height="58" rx="10" fill="#deecff" stroke="#3269ad" stroke-width="1.4"/>
+<text x="280.0" y="144" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">Prepare the steps for answering</text>
+<rect x="12.0" y="204" width="256.0" height="58" rx="10" fill="#d2f4e9" stroke="#14806c" stroke-width="1.4"/>
+<text x="140.0" y="238" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">Choose how to search</text>
+<rect x="292.0" y="204" width="256.0" height="58" rx="10" fill="#d2f4e9" stroke="#14806c" stroke-width="1.4"/>
+<text x="420.0" y="238" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#163556">Prepare the Gemini client</text>
+</svg>
